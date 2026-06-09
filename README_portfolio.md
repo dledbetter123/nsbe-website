@@ -1,0 +1,1 @@
+Designing and developing the official website for our local NSBE chapter to enhance online presence and member engagement. This project involved creating a dynamic and responsive website that serves as a central hub for chapter news, events, and resources.
